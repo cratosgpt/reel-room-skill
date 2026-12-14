@@ -86,6 +86,14 @@ Or just say it: "edit this video into a reel", "cut the pauses out of this", "ad
 
 One engine, `skills/reel/reelroom.py`, does the work with ffmpeg: silence detection on the actual audio, cuts with tiny fades so joins don't click, two-pass EBU R128 loudness, side-chain ducking for music, captions drawn with Pillow and overlaid in a single pass. Every cut also moves your word timings, so captions stay in sync through every edit. Claude runs the steps, reads the results, looks at the check images, and tells you what it would fix.
 
+## Files
+
+```
+skills/reel/reelroom.py   the engine every skill runs (ffmpeg, Whisper, Pillow; otherwise standard library)
+skills/<name>/SKILL.md    what Claude does for each of the 13 skills
+tests/                    16 tests: timeline maths, the retake finder, and real ffmpeg runs on generated video
+```
+
 Tests: `python3 -m unittest discover -s tests` (the media tests need ffmpeg and Pillow).
 
 MIT licensed. By [@cratosgpt](https://github.com/cratosgpt).
