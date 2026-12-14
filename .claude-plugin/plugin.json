@@ -1,0 +1,10 @@
+{
+  "name": "reel-room",
+  "description": "13 Claude Code skills that edit your videos: raw take in, finished reel out. Cuts retakes and pauses, levels your voice, burns in captions, adds music, sound effects and b-roll, checks your hook, safe zones and cover. Runs locally with ffmpeg and Whisper. Free.",
+  "version": "1.0.0",
+  "author": {"name": "cratosgpt", "url": "https://github.com/cratosgpt"},
+  "homepage": "https://github.com/cratosgpt/reel-room-skill",
+  "repository": "https://github.com/cratosgpt/reel-room-skill",
+  "license": "MIT",
+  "keywords": ["claude-code", "video-editing", "reels", "tiktok", "shorts", "captions", "ffmpeg", "whisper", "content-creation"]
+}

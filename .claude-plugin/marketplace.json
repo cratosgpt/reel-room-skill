@@ -1,0 +1,19 @@
+{
+  "name": "reel-room",
+  "owner": {
+    "name": "cratosgpt",
+    "url": "https://github.com/cratosgpt"
+  },
+  "plugins": [
+    {
+      "name": "reel-room",
+      "description": "A video editing skill pack for Claude Code: raw take to finished reel, plus captions, retake and pause cutting, loudness, music, sound effects, b-roll, hook, safe-zone and cover checks, and scripts in your voice.",
+      "source": "./",
+      "category": "productivity",
+      "homepage": "https://github.com/cratosgpt/reel-room-skill"
+    }
+  ],
+  "metadata": {
+    "description": "Reel Room: Claude Code edits your videos."
+  }
+}
